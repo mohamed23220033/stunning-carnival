@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mohamed Essam — Portfolio</title>
+<meta name="description" content="Mohamed Essam — Computer Science student & Front-End Developer. HTML, CSS, JavaScript, TypeScript, React, Python." />
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0b1020;--bg2:#121936;--card:#161f45;--accent:#6c8cff;--accent2:#38e1c6;--text:#eef1ff;--muted:#a6b0d4;--line:rgba(255,255,255,.1)}
+body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:radial-gradient(1000px 500px at 20% -5%,#24306e 0%,transparent 60%),radial-gradient(800px 400px at 90% 10%,#0e5a55 0%,transparent 60%),var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);background:rgba(11,16,32,.75);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;max-width:1080px;margin:0 auto}
+.logo{font-weight:800;letter-spacing:.5px;font-size:20px}.logo span{color:var(--accent2)}
+.links{display:flex;gap:18px;font-size:14px;color:var(--muted)}.links a{text-decoration:none}.links a:hover{color:#fff}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#081020;font-weight:700;text-decoration:none;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.hero{padding:72px 0 30px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:13px;background:rgba(255,255,255,.04)}
+h1{font-size:clamp(38px,6vw,62px);line-height:1.05;margin:18px 0 12px}.grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);font-size:17px;max-width:560px}
+.cta{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.stats{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+.stat{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:16px;padding:12px 18px;min-width:130px}.stat b{font-size:22px;display:block}.stat small{color:var(--muted)}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:20px;padding:26px}
+.profile{text-align:center}.avatar{width:130px;height:130px;border-radius:50%;margin:0 auto 14px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-size:46px;font-weight:800;color:#081020}
+section{padding:28px 0}
+h2{font-size:28px;margin-bottom:6px}h2+p{color:var(--muted);margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}@media(max-width:820px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}.skill h3{font-size:16px;margin-bottom:8px}.bar{height:8px;background:rgba(255,255,255,.1);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2))}.skill small{color:var(--muted)}
+.proj{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}.proj h3{font-size:17px}.proj p{color:var(--muted);font-size:14px;flex:1}.tag{font-size:12px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--muted);display:inline-block}.proj a{text-decoration:none;color:var(--accent2);font-weight:600;font-size:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){.two{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);margin-top:20px;padding:26px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+.contact-list{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.contact-list a{padding:10px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;font-size:14px;background:rgba(255,255,255,.04)}
+</style>
+</head>
+<body>
+<nav><div class="nav-inner">
+<div class="logo">Mohamed <span>Essam</span></div>
+<div class="links"><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<div class="wrap">
+<div class="hero">
+<div>
+<div class="pill">👋 Hi, I'm Mohamed Essam — Computer Science Student</div>
+<h1>Building the web with <span class="grad">HTML, CSS, JS & React</span></h1>
+<p class="sub">Faculty of Engineering, Computer Science Department, Ahram Canadian University. I create responsive websites, e-commerce stores, Python GUI apps and data dashboards. This site lives in my GitHub repo <b>stunning-carnival</b>.</p>
+<div class="cta">
+<a class="btn" href="#projects">View My Work</a>
+<a class="btn ghost" href="https://github.com/mohamed23220033" target="_blank" rel="noopener">GitHub Profile</a>
+</div>
+<div class="stats">
+<div class="stat"><b>12+</b><small>Repositories</small></div>
+<div class="stat"><b>14</b><small>Stars earned</small></div>
+<div class="stat"><b>6+</b><small>Tech skills</small></div>
+</div>
+</div>
+<div class="card profile">
+<div class="avatar">ME</div>
+<h3>Mohamed Essam</h3>
+<p style="color:var(--muted);font-size:14px">Front-End Developer • Python • React</p>
+<p style="margin-top:12px;font-size:14px;color:var(--muted)">📍 Egypt (UTC+02:00)<br/>🎓 Ahram Canadian University<br/>📫 mohamedessam2322003@gmail.com</p>
+<div class="contact-list" style="justify-content:center">
+<a href="https://github.com/mohamed23220033" target="_blank" rel="noopener">GitHub</a>
+<a href="https://www.linkedin.com/in/mohamed-essam-816ba1195" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</div>
+</div>
+
+<section id="skills">
+<h2>💪 My Skills</h2>
+<p>Everything I use, taken from my real GitHub work.</p>
+<div class="grid">
+<div class="skill"><h3>🌐 HTML5 — 95%</h3><div class="bar"><i style="width:95%"></i></div><small>Semantic pages, portfolio sites, mohamed23220033.github.io</small></div>
+<div class="skill"><h3>🎨 CSS3 — 92%</h3><div class="bar"><i style="width:92%"></i></div><small>Responsive design, animations, front-end-project, html-css-items</small></div>
+<div class="skill"><h3>⚡ JavaScript — 85%</h3><div class="bar"><i style="width:85%"></i></div><small>Interactive stores: Muscle-Store, Air-Store, inmoov</small></div>
+<div class="skill"><h3>🔷 TypeScript — 80%</h3><div class="bar"><i style="width:80%"></i></div><small>data-wizardry-dash, my-react-folio-spark</small></div>
+<div class="skill"><h3>⚛️ React — 82%</h3><div class="bar"><i style="width:82%"></i></div><small>my-react-folio-spark portfolio with modern UI</small></div>
+<div class="skill"><h3>🐍 Python — 78%</h3><div class="bar"><i style="width:78%"></i></div><small>Python-Gui-APP desktop apps</small></div>
+<div class="skill"><h3>🛒 E-commerce UI — 88%</h3><div class="bar"><i style="width:88%"></i></div><small>Muscle-Store & Air-Store product pages, carts</small></div>
+<div class="skill"><h3>📊 Data Dashboards — 75%</h3><div class="bar"><i style="width:75%"></i></div><small>data-wizardry-dash visualizations</small></div>
+<div class="skill"><h3>🤖 Git & GitHub — 90%</h3><div class="bar"><i style="width:90%"></i></div><small>12 repos, version control, GitHub Pages</small></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>🚀 Projects from my GitHub</h2>
+<p>Selected public work — click to open on GitHub.</p>
+<div class="grid">
+<div class="proj"><span class="tag">HTML • Portfolio</span><h3>mohamed23220033.github.io</h3><p>My personal site template in pure HTML.</p><a href="https://github.com/mohamed23220033/mohamed23220033.github.io" target="_blank" rel="noopener">Open →</a></div>
+<div class="proj"><span class="tag">CSS • Frontend</span><h3>front-end-project.github.io</h3><p>Complete front-end landing project with modern CSS.</p><a href="https://github.com/mohamed23220033/front-end-project.github.io" target="_blank" rel="noopener">Open →</a></div>
+<div class="proj"><span class="tag">CSS</span><h3>html-css-items</h3><p>Collection of HTML/CSS components & experiments.</p><a href="https://github.com/mohamed23220033/html-css-items" target="_blank" rel="noopener">Open →</a></div>
+<div class="proj"><span class="tag">JavaScript • Store</span><h3>Muscle-Store</h3><p>E-commerce UI for a supplement store.</p><a href="https://github.com/mohamed23220033/Muscle-Store" target="_blank" rel="noopener">Open →</a></div>
+<div class="proj"><span class="tag">JavaScript • Store</span><h3>Air-Store</h3><p>E-commerce UI with product listings & cart flow.</p><a href="https://github.com/mohamed23220033/Air-Store" target="_blank" rel="noopener">Open →</a></div>
+<div class="proj"><span class="tag">Python • GUI</span><h3>Python-Gui-APP</h3><p>Desktop GUI application built with Python.</p><a href="https://github.com/mohamed23220033/Python-Gui-APP" target="_blank" rel="noopener">Open →</a></div>
+<div class="proj"><span class="tag">JavaScript</span><h3>inmoov</h3><p>JavaScript experiments / robotics-related code.</p><a href="https://github.com/mohamed23220033/inmoov" target="_blank" rel="noopener">Open →</a></div>
+<div class="proj"><span class="tag">TypeScript • Data</span><h3>data-wizardry-dash</h3><p>Data dashboard (private) — analytics & charts.</p><a href="https://github.com/mohamed23220033/data-wizardry-dash" target="_blank" rel="noopener">Open →</a></div>
+<div class="proj"><span class="tag">TypeScript • React</span><h3>my-react-folio-spark</h3><p>React portfolio starter with sparkling UI.</p><a href="https://github.com/mohamed23220033/my-react-folio-spark" target="_blank" rel="noopener">Open →</a></div>
+</div>
+</section>
+
+<section id="about">
+<h2>🎓 About Me</h2>
+<p>Student • Developer • Funny fact: I am Funny 😄</p>
+<div class="two">
+<div class="card"><h3>Education</h3><p style="color:var(--muted)">Faculty of Engineering, Computer Science Department<br/><b style="color:#fff">Ahram Canadian University</b><br/>Focused on software engineering, web development and problem solving.</p></div>
+<div class="card"><h3>What I Do</h3><p style="color:var(--muted)">• Responsive websites (HTML/CSS/JS)<br/>• React + TypeScript apps<br/>• Python GUI tools<br/>• E-commerce front-ends<br/>• GitHub Pages deployment</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>📬 Contact</h2>
+<p>Want a website like this? Reach out!</p>
+<div class="card">
+<p>Email: <b>mohamedessam2322003@gmail.com</b></p>
+<p>GitHub: <b>mohamed23220033</b> — 12 repos, 14 stars</p>
+<div class="contact-list">
+<a href="mailto:mohamedessam2322003@gmail.com">Send Email</a>
+<a href="https://github.com/mohamed23220033" target="_blank" rel="noopener">GitHub</a>
+<a href="https://www.linkedin.com/in/mohamed-essam-816ba1195" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</div>
+</section>
+</div>
+
+<footer>© 2026 Mohamed Essam • Built with ❤️ and hosted on GitHub Pages • Repo: stunning-carnival</footer>
+</body>
+</html>
